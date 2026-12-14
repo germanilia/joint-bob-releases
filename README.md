@@ -4,7 +4,7 @@ Public installation packages and checksums for Joint Bob. No GitHub account or u
 
 [Download the latest release](https://github.com/germanilia/joint-bob-releases/releases/latest)
 
-## Install or migrate
+## Install
 
 Run on macOS or Ubuntu as the user who runs Joint Bob:
 
@@ -16,11 +16,7 @@ rm -f "$installer"
 
 The installer verifies the release archive's SHA-256 checksum before installation and uses Joint Bob's transactional installer.
 
-## Existing installations
-
-Version `2.249.0` is the public-feed migration release. The identical package is also published on [the previous public feed](https://github.com/iliagerman/joint-bob/releases/tag/v2.249.0), so older installations can update normally and then use this repository.
-
-An interim installation that already uses the private GitHub feed but has no token can use the installer above to migrate. Remove any explicit `JOINT_BOB_RELEASE_API` override to use the new public default.
+To install a specific version, set `JOINT_BOB_REF` to its release tag (for example `v2.376.6`) and `JOINT_BOB_ARCHIVE_SHA256` to the checksum published with that release.
 
 ## Repository contents
 
